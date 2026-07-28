@@ -2,7 +2,7 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 
-df=pd.read_csv("Project_Netflix_Data_Analysis/netflix_database.csv")
+df=pd.read_csv("netflix_database.csv")
 df=df.dropna(subset=["show_id","type","title","director","cast","country","date_added","release_year","rating","duration","listed_in"])
 #df.drop("description",axis=1,inplace=True)
 #df.drop(columns=["description"],inplace=True)
